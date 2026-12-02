@@ -8,7 +8,7 @@ The system was developed using Siemens TIA Portal and Ladder Logic (LAD), with a
 
 The automation system covers major production stages, from raw material crushing to final cement packing.
 
-Project Objectives
+## Project Objectives
 
 - Automate and coordinate the major production processes.
 - Improve operational reliability through control sequences and interlocks.
@@ -16,7 +16,7 @@ Project Objectives
 - Implement alarms and protection logic to handle abnormal operating conditions.
 - Provide centralized monitoring and operator control.
 
-Software and Technologies
+## Software and Technologies
 
 - Siemens TIA Portal
 - PLC Programming – Ladder Logic (LAD)
@@ -32,7 +32,7 @@ Software and Technologies
 
   
 
-Main Process Stages
+## Main Process Stages
 
 1. Crushing: Automated operation of raw material conveyors and crushers, including sequencing and protection.
 2. Raw Material Silos: Material storage, level monitoring, and controlled discharge.
@@ -41,7 +41,7 @@ Main Process Stages
 5. Cooling: Monitoring and control of the cooling stage.
 6. Cement Packing: Control and monitoring of the final packing stage.
 
-Control System Features
+## Control System Features
 
 - Sequential equipment operation.
 - Motor start/stop control.
@@ -50,13 +50,13 @@ Control System Features
 - Alarm generation and fault monitoring.
 - HMI-based process visualization and operator interaction.
 
-Project Implementation
+## Project Implementation
 
 The control logic was developed in Ladder Logic using Siemens TIA Portal. HMI screens were designed to provide process visualization, equipment status, alarms, and operator control.
 
 The project was implemented and tested in a simulation environment.
 
-Project Scope
+## Project Scope
 
 This is an academic, simulation-based 
 engineering project. It demonstrates the design and development of a PLC-based industrial automation system and does not represent a physical installation in an operating cement plant.
