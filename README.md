@@ -24,6 +24,14 @@ Software and Technologies
 - Variable Frequency Drives (VFDs)
 - Sensors and Industrial Instrumentation
 
+
+## Software Requirements
+- Siemens TIA Portal V18.
+- The project archive is provided in ZIP format.
+- Extract the archive before opening the project in TIA Portal V18.
+
+  
+
 Main Process Stages
 
 1. Crushing: Automated operation of raw material conveyors and crushers, including sequencing and protection.
@@ -50,4 +58,13 @@ The project was implemented and tested in a simulation environment.
 
 Project Scope
 
-This is an academic, simulation-based engineering project. It demonstrates the design and development of a PLC-based industrial automation system and does not represent a physical installation in an operating cement plant.
+This is an academic, simulation-based 
+engineering project. It demonstrates the design and development of a PLC-based industrial automation system and does not represent a physical installation in an operating cement plant.
+
+
+## Download TIA Portal Project
+
+The complete TIA Portal V18 project is available
+in the release section.
+
+[Download TIA Portal V18 Project](https://github.com/MohamedAwad66/Portland-Cement-Plant-Automation/releases/download/V1.0/Portland-Cement-Plant-PLC-Project-TIA-Portal-V18.zip)
